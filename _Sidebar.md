@@ -16,4 +16,4 @@
 2. `gpo` module
 3. `misc` module
 4. `hunting` module
-5. Internal API
+5. [Internal API](https://github.com/the-useless-one/pywerview/wiki/Internal-API)

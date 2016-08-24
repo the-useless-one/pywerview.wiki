@@ -5,6 +5,8 @@
 1. [Installation](https://github.com/the-useless-one/pywerview/wiki/Installation)
 
 # Usage
+1. [Usage mode description](https://github.com/the-useless-one/pywerview/wiki/Usage-mode-description)
+
 ## CLI
 1. [Net functions](https://github.com/the-useless-one/pywerview/wiki/Net-functions-%28CLI-mode%29)
 2. [GPO functions](https://github.com/the-useless-one/pywerview/wiki/GPO-functions-%28CLI-mode%29)

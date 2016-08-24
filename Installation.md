@@ -5,12 +5,13 @@
 
 # Setup
 To use PywerView, you just have to clone the repository. You can then launch it as a CLI program:
-
-    $ git clone https://github.com/the-useless-one/pywerview
-    $ cd pywerview
-    $ ./pywerview.py --help
-
+```
+$ git clone https://github.com/the-useless-one/pywerview
+$ cd pywerview
+$ ./pywerview.py --help
+```
 You also have the possibility of using `setuptools` to install PywerView system-wide (or in a virtualenv):
-
-    # python setup.py install
-    $ pywerview --help
+```
+# python setup.py install
+$ pywerview --help
+```

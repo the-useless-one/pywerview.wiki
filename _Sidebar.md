@@ -2,7 +2,7 @@
 1. [Home](https://github.com/the-useless-one/pywerview/wiki/)
 
 # Setup
-1. Installation
+1. [Installation](https://github.com/the-useless-one/pywerview/wiki/Installation)
 
 # Usage
 ## CLI

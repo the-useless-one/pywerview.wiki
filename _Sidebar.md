@@ -12,4 +12,8 @@
 4. Hunting functions
 
 ## Python library
-1. 
+1. `net` module
+2. `gpo` module
+3. `misc` module
+4. `hunting` module
+5. Internal API

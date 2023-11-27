@@ -6,4 +6,4 @@ PywerView can be directly launched from the command line interface, by issuing `
 
 # Python library
 
-The CLI tool is just a wrapper around the internal API of PywerView. You can develop your own scripts using this API, for more advanced usage (for example, if you wanted to develop something like [BloodHound](https://github.com/adaptivethreat/BloodHound) in Python).
+The CLI tool is just a wrapper around the internal API of PywerView. You can develop your own scripts using this API, for more advanced usage (for example, if you wanted to develop something like [BloodHound](https://github.com/BloodHoundAD/BloodHound) or [PingCastle](https://github.com/vletoux/pingcastle) in Python).

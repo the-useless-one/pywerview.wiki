@@ -2,7 +2,7 @@
 
 ## Help
 
-```console
+```
 usage: pywerview.py get-netuser [-h] [-w DOMAIN] [-u USER] [-p PASSWORD] [--hashes LMHASH:NTHASH] [-k] -t DOMAIN_CONTROLLER [--tls] [-l {CRITICAL,WARNING,DEBUG,ULTRA}] [--json]
                                 [--cert USER_CERT] [--key USER_KEY] [--simple-auth] [--username QUERIED_USERNAME] [-d QUERIED_DOMAIN] [-a ADS_PATH] [--unconstrained] [--admin-count]
                                 [--allow-delegation] [--preauth-notreq] [--spn] [--custom-filter CUSTOM_FILTER] [--attributes ATTRIBUTES [ATTRIBUTES ...]]
@@ -51,38 +51,37 @@ options:
 
 ```console
 user@goad:~/pywerview $ python3 pywerview.py get-netuser -u cersei.lannister -p il0vejaime -t kingslanding.sevenkingdoms.local --username tywin.lannister
-
-objectclass:           top, person, organizationalPerson, user                                                                                                                                
-cn:                    tywin.lannister                                                         
-sn:                    Lanister                                                                
-l:                     Casterly Rock                                                           
-description:           Tywin Lanister                                                          
-givenname:             Tywin                                                                   
+objectclass:           top, person, organizationalPerson, user
+cn:                    tywin.lannister
+sn:                    Lanister
+l:                     Casterly Rock
+description:           Tywin Lanister
+givenname:             Tywin
 distinguishedname:     CN=tywin.lannister,OU=Crownlands,DC=sevenkingdoms,DC=local
-instancetype:          4                                                                       
-whencreated:           2025-07-29 11:24:03+00:00                                               
-whenchanged:           2025-12-09 14:01:52+00:00        
-usncreated:            17504                                                                   
-memberof:              CN=Lannister,OU=Westerlands,DC=sevenkingdoms,DC=local                   
-usnchanged:            1111636                                                                                                                                                                
-name:                  tywin.lannister                                                         
-objectguid:            {661402ca-8a2e-48c7-b38a-0be4948abfcb}                 
+instancetype:          4
+whencreated:           2025-07-29 11:24:03+00:00
+whenchanged:           2025-12-09 14:01:52+00:00
+usncreated:            17504
+memberof:              CN=Lannister,OU=Westerlands,DC=sevenkingdoms,DC=local
+usnchanged:            1111636
+name:                  tywin.lannister
+objectguid:            {661402ca-8a2e-48c7-b38a-0be4948abfcb}
 useraccountcontrol:    NORMAL_ACCOUNT, DONT_EXPIRE_PASSWORD
-badpwdcount:           3                                                                       
-codepage:              0                                                                       
-countrycode:           0                                                                       
-badpasswordtime:       2025-12-09 14:11:49.257532+00:00                                      
+badpwdcount:           3
+codepage:              0
+countrycode:           0
+badpasswordtime:       2025-12-09 14:11:49.257532+00:00
 lastlogoff:            1601-01-01 00:00:00+00:00
-lastlogon:             1601-01-01 00:00:00+00:00                                                                                                                                              
-pwdlastset:            2025-07-29 11:24:03.158035+00:00                            
-primarygroupid:        513                                                                     
-objectsid:             S-1-5-21-67569864-3602506533-194968141-1113                             
-accountexpires:        9999-12-31 23:59:59.999999+00:00                                        
-logoncount:            0                                                                       
-samaccountname:        tywin.lannister                                                         
-samaccounttype:        USER_OBJECT                                                             
+lastlogon:             1601-01-01 00:00:00+00:00
+pwdlastset:            2025-07-29 11:24:03.158035+00:00
+primarygroupid:        513
+objectsid:             S-1-5-21-67569864-3602506533-194968141-1113
+accountexpires:        9999-12-31 23:59:59.999999+00:00
+logoncount:            0
+samaccountname:        tywin.lannister
+samaccounttype:        USER_OBJECT
 managedobjects:        CN=Lannister,OU=Westerlands,DC=sevenkingdoms,DC=local
-objectcategory:        CN=Person,CN=Schema,CN=Configuration,DC=sevenkingdoms,DC=local          
+objectcategory:        CN=Person,CN=Schema,CN=Configuration,DC=sevenkingdoms,DC=local
 dscorepropagationdata: 2025-11-28 07:55:25+00:00, 2025-07-29 11:34:24+00:00, 1601-01-01 00:00:01+00:00
 lastlogontimestamp:    2025-12-09 14:01:52.855202+00:00
 ```
@@ -91,6 +90,9 @@ lastlogontimestamp:    2025-12-09 14:01:52.855202+00:00
 
 ```console
 user@goad-linux:~/pywerview $ python3 pywerview.py get-netuser -u cersei.lannister -p il0vejaime -t kingslanding.sevenkingdoms.local --attributes samaccountname description
+samaccountname: nulos
+description:    
+
 description:    Maester Pycelle
 samaccountname: maester.pycelle
 
